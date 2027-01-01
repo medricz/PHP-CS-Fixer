@@ -5,6 +5,7 @@ on:
   push:
     branches:
       - master
+      - ci-test/**
 
 permissions:
   contents: read # to fetch code (actions/checkout)

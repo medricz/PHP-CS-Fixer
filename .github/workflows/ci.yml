@@ -5,6 +5,7 @@ on:
   push:
     branches:
       - master
+      - ci-test/**
 
 permissions:
   contents: read # to fetch code (actions/checkout)
@@ -189,13 +190,6 @@ jobs:
             php-version: ${{ needs.setup.outputs.PHP_MAX }}
             job-description: tests on macOS
             run-tests: 'yes'
-
-          - operating-system: ubuntu-26.04
-            php-version: ${{ needs.setup.outputs.PHP_MAX }}
-            job-description: code coverage
-            run-tests: 'yes'
-            collect-code-coverage: 'yes'
-            allow-to-fail: 'yes' # don't prevent the build when remote coverage reporting service is down
 
           - operating-system: ubuntu-26.04
             php-version: ${{ needs.setup.outputs.PHP_MAX }}
