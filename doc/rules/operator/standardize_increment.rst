@@ -4,6 +4,19 @@ Rule ``standardize_increment``
 
 Increment and decrement operators should be used if possible.
 
+Warning
+-------
+
+This rule is RISKY
+~~~~~~~~~~~~~~~~~~
+
+Risky when the value is not always a number: ``+= 1`` and ``-= 1`` turn
+``null``, ``false`` and ``true`` into a number, while ``++`` and ``--`` keep
+``false`` and ``true``, and ``--`` also keeps ``null``. For example, adding 1 to
+the result of ``strpos()`` no longer gives ``1`` when nothing was found. Also
+risky for elements of ``ArrayAccess`` objects, which ``++`` and ``--`` may not
+be able to change.
+
 Examples
 --------
 
@@ -34,8 +47,8 @@ Rule sets
 
 The rule is part of the following rule sets:
 
-- `@PhpCsFixer <./../../ruleSets/PhpCsFixer.rst>`_
-- `@Symfony <./../../ruleSets/Symfony.rst>`_
+- `@PhpCsFixer:risky <./../../ruleSets/PhpCsFixerRisky.rst>`_
+- `@Symfony:risky <./../../ruleSets/SymfonyRisky.rst>`_
 
 References
 ----------

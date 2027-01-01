@@ -48,7 +48,14 @@ final class StandardizeIncrementFixer extends AbstractIncrementOperatorFixer
                 new CodeSample("<?php\n\$i += 1;\n"),
                 new CodeSample("<?php\n\$i -= 1;\n"),
             ],
+            null,
+            'Risky when the value is not always a number: `+= 1` and `-= 1` turn `null`, `false` and `true` into a number, while `++` and `--` keep `false` and `true`, and `--` also keeps `null`. For example, adding 1 to the result of `strpos()` no longer gives `1` when nothing was found. Also risky for elements of `ArrayAccess` objects, which `++` and `--` may not be able to change.',
         );
+    }
+
+    public function isRisky(): bool
+    {
+        return true;
     }
 
     /**

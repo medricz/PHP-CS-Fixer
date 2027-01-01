@@ -644,7 +644,7 @@ Operator
 - `operator_linebreak <./operator/operator_linebreak.rst>`_ *(configurable)*
 
   Operators - when multiline - must always be at the beginning or at the end of the line.
-- `standardize_increment <./operator/standardize_increment.rst>`_
+- `standardize_increment <./operator/standardize_increment.rst>`_ *(risky)*
 
   Increment and decrement operators should be used if possible.
 - `standardize_not_equals <./operator/standardize_not_equals.rst>`_

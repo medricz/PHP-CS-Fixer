@@ -176,7 +176,6 @@ Rules
 
   ``['remove_in_empty_for_expressions' => true]``
 
-- `standardize_increment <./../rules/operator/standardize_increment.rst>`_
 - `standardize_not_equals <./../rules/operator/standardize_not_equals.rst>`_
 - `statement_indentation <./../rules/whitespace/statement_indentation.rst>`_ with config:
 

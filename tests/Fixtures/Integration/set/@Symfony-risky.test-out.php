@@ -20,6 +20,14 @@ function makeHandler($id)
     };
 }
 
+function nextPosition($text)
+{
+    $position = strpos($text, '/');
+    ++$position;
+
+    return $position;
+}
+
 final class MyClass
 {
     function finalMethod(): void{}

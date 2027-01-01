@@ -117,6 +117,14 @@ function makeHandler($id)
     };
 }
 
+function nextPosition($text)
+{
+    $position = strpos($text, '/');
+    $position += 1;
+
+    return $position;
+}
+
 final class FinalClass
 {
     final public function finalMethod()
